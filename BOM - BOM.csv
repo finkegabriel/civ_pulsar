@@ -1,0 +1,5 @@
+Item #,Designator,Qty,Manufacturer,MPN,Description,Package/Connector,Notes
+1,ADP-01,2,Alfa Network,AWUS036ACM,802.11ac Dual-Antenna USB Adapter (MT7612U),USB 3.0 / RP-SMA,Main radio for monitor mode
+2,ANT-01,4,LCOM,ANT-127-001,"HG72710LP-NF L-COM WIDE BAND PANEL RF ANTENNA 802.11b/g ISM, WI-FI, WLAN ROHS",N-Female,Main directional antennas
+3,CBL-01,4,MPD Digital,RG58-N-RPSMA-3,Low Loss RG58 Coaxial Cable (3ft),N-Male to RP-SMA Male,Connects LPDA to Adapter
+5,CON-01,1,Proxicast,ANT-KIT-1,RF Coaxial Adapter Kit (SMA/RP-SMA),Multi-type,Emergency spares for field repairs
